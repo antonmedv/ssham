@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	charm.land/ssh v0.4.3
 	charm.land/wish/v2 v2.0.5
-	github.com/charmbracelet/x/ansi v0.11.9
+	github.com/charmbracelet/x/ansi v0.11.10
 	github.com/charmbracelet/x/vt v0.1.0
 	golang.org/x/crypto v0.59.0
 )
