@@ -4,14 +4,14 @@ go 1.27.1
 
 require (
 	charm.land/ssh v0.4.3
-	charm.land/wish/v2 v2.0.5
-	github.com/charmbracelet/x/ansi v0.11.9
-	github.com/charmbracelet/x/vt v0.1.0
+	charm.land/wish/v2 v2.0.6
+	github.com/charmbracelet/x/ansi v0.11.10
+	github.com/charmbracelet/x/vt v0.1.1
 	golang.org/x/crypto v0.59.0
 )
 
 require (
-	charm.land/bubbletea/v2 v2.1.1 // indirect
+	charm.land/bubbletea/v2 v2.1.3 // indirect
 	charm.land/lipgloss/v2 v2.1.1 // indirect
 	charm.land/log/v2 v2.0.1 // indirect
 	github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be // indirect
